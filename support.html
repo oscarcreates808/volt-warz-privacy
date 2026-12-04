@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Support for Volt Warz, a free-to-play arcade game by Oscar Hernandez.">
+<meta name="theme-color" content="#140818">
+<title>Volt Warz support</title>
+<style>
+  :root {
+    --bg: #140818;
+    --card: #1a1028;
+    --ink: #fff6e4;
+    --muted: #ffd0ea;
+    --gold: #ffd56a;
+    --cyan: #39f0ff;
+    --pink: #ff4d9a;
+    --orange: #ff7a3c;
+  }
+  * { box-sizing: border-box; }
+  html { background: var(--bg); }
+  body {
+    margin: 0;
+    min-height: 100%;
+    background: var(--bg);
+    color: var(--ink);
+    font: 1.05rem/1.6 "Segoe UI", system-ui, sans-serif;
+    padding: max(16px, env(safe-area-inset-top)) max(16px, env(safe-area-inset-right)) max(28px, env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left));
+  }
+  main { max-width: 40rem; margin: 0 auto; }
+  header {
+    border: 4px solid var(--gold);
+    background: var(--card);
+    box-shadow: 6px 6px 0 var(--cyan);
+    padding: 16px 18px 14px;
+  }
+  .kicker {
+    margin: 0;
+    color: var(--cyan);
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+  }
+  h1 {
+    margin: 6px 0 8px;
+    font-size: 1.7rem;
+    line-height: 1.2;
+    letter-spacing: 0.04em;
+    color: var(--gold);
+  }
+  nav { margin-top: 10px; }
+  nav a {
+    display: inline-block;
+    margin: 0 10px 6px 0;
+    color: var(--cyan);
+    font-weight: 700;
+  }
+  nav a[aria-current="page"] { color: var(--orange); }
+  a { color: var(--cyan); }
+  a:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+  .lead { margin: 18px 0 0; color: var(--muted); }
+  section {
+    margin-top: 16px;
+    background: var(--card);
+    border: 3px solid #2a1840;
+    padding: 14px 16px;
+  }
+  h2 {
+    margin: 0 0 8px;
+    font-size: 1.15rem;
+    color: var(--gold);
+  }
+  p { margin: 0 0 10px; }
+  p:last-child { margin-bottom: 0; }
+  code {
+    font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+    color: var(--gold);
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <p class="kicker">VOLT WARZ</p>
+    <h1>Support</h1>
+    <nav>
+      <a href="index.html">Privacy</a>
+      <a href="support.html" aria-current="page">Support</a>
+    </nav>
+  </header>
+  <p class="lead">Volt Warz is a free-to-play arcade game. Developer: Oscar Hernandez.</p>
+
+  <section>
+    <h2>How to contact us</h2>
+    <p>Email <a href="mailto:hernandez.2014camaro@icloud.com">hernandez.2014camaro@icloud.com</a>. That is the address for help and for privacy questions.</p>
+  </section>
+
+  <section>
+    <h2>Lost progress</h2>
+    <p>Score, coins, suits, and settings stay on the device only. There is no account and no cloud copy.</p>
+    <p>Uninstalling the app deletes the save. A new install starts over.</p>
+  </section>
+
+  <section>
+    <h2>Purchases and refunds</h2>
+    <p>Optional coin packs are sold through Apple In-App Purchase. Apple handles the payment. The developer does not run a payment form and does not receive payment details.</p>
+    <p>Refunds go through Apple at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
+    <p>Restore Purchases asks Apple if this Apple ID has purchases to restore. The coin packs are consumable, so they are not restored.</p>
+  </section>
+
+  <section>
+    <h2>Turn off Real Weather</h2>
+    <p>Real weather is off unless you turn it on.</p>
+    <p>On the title screen, the corner button reads REAL ON, or LIVE plus a weather word, while it is on. Tap that button until it reads REAL OFF.</p>
+    <p>You can also open the hub from the title screen, choose Settings, and tap Real weather until the button says Off.</p>
+    <p>If it is on, the device asks for approximate location and sends that latitude and longitude to Open-Meteo (<code>api.open-meteo.com</code>) to choose rain, snow, or clear for the current level. The developer does not receive that location and does not store the forecast. If the request fails, the level keeps its own weather.</p>
+    <p>That request is not analytics and it is not used to track anyone. The same wording is on the <a href="index.html">privacy policy</a>.</p>
+  </section>
+
+  <section>
+    <h2>How to reach us</h2>
+    <p>Oscar Hernandez, <a href="mailto:hernandez.2014camaro@icloud.com">hernandez.2014camaro@icloud.com</a>.</p>
+  </section>
+</main>
+</body>
+</html>

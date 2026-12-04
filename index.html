@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Privacy policy for Volt Warz, a free-to-play arcade game by Oscar Hernandez.">
+<meta name="theme-color" content="#140818">
+<title>Volt Warz privacy policy</title>
+<style>
+  :root {
+    --bg: #140818;
+    --card: #1a1028;
+    --ink: #fff6e4;
+    --muted: #ffd0ea;
+    --gold: #ffd56a;
+    --cyan: #39f0ff;
+    --pink: #ff4d9a;
+    --orange: #ff7a3c;
+  }
+  * { box-sizing: border-box; }
+  html { background: var(--bg); }
+  body {
+    margin: 0;
+    min-height: 100%;
+    background: var(--bg);
+    color: var(--ink);
+    font: 1.05rem/1.6 "Segoe UI", system-ui, sans-serif;
+    padding: max(16px, env(safe-area-inset-top)) max(16px, env(safe-area-inset-right)) max(28px, env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left));
+  }
+  main {
+    max-width: 40rem;
+    margin: 0 auto;
+  }
+  header {
+    border: 4px solid var(--gold);
+    background: var(--card);
+    box-shadow: 6px 6px 0 var(--cyan);
+    padding: 16px 18px 14px;
+  }
+  .kicker {
+    margin: 0;
+    color: var(--cyan);
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+  }
+  h1 {
+    margin: 6px 0 8px;
+    font-size: 1.7rem;
+    line-height: 1.2;
+    letter-spacing: 0.04em;
+    color: var(--gold);
+  }
+  nav { margin-top: 10px; }
+  nav a {
+    display: inline-block;
+    margin: 0 10px 6px 0;
+    color: var(--cyan);
+    font-weight: 700;
+  }
+  nav a[aria-current="page"] { color: var(--orange); }
+  a { color: var(--cyan); }
+  a:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+  .meta { margin: 18px 0 0; color: var(--muted); }
+  .meta strong { color: var(--ink); }
+  section {
+    margin-top: 16px;
+    background: var(--card);
+    border: 3px solid #2a1840;
+    padding: 14px 16px;
+  }
+  h2 {
+    margin: 0 0 8px;
+    font-size: 1.15rem;
+    color: var(--gold);
+  }
+  p { margin: 0 0 10px; }
+  p:last-child { margin-bottom: 0; }
+  ul { margin: 0; padding-left: 1.2rem; }
+  li { margin: 0 0 6px; }
+  code {
+    font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+    color: var(--gold);
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <p class="kicker">VOLT WARZ</p>
+    <h1>Privacy policy</h1>
+    <nav>
+      <a href="index.html" aria-current="page">Privacy</a>
+      <a href="support.html">Support</a>
+    </nav>
+  </header>
+  <p class="meta">Volt Warz is a free-to-play arcade game for iPhone and iPad. This page says what the game does with information. It is written for players and for App Store review.</p>
+  <p class="meta"><strong>Developer:</strong> Oscar Hernandez<br>
+  <strong>Effective date:</strong> December 3, 2026<br>
+  <strong>Contact:</strong> <a href="mailto:hernandez.2014camaro@icloud.com">hernandez.2014camaro@icloud.com</a></p>
+
+  <section>
+    <h2>The short version</h2>
+    <ul>
+      <li>There is no account.</li>
+      <li>There are no ads.</li>
+      <li>There is no analytics and no tracking.</li>
+      <li>No third-party SDK in the game collects data for the developer.</li>
+      <li>Score, coins, suits, and settings stay on the device.</li>
+      <li>Coin packs are optional. Apple processes the payment. The developer never sees the card, the Apple ID password, or the receipt contents on a server.</li>
+      <li>The game is not directed at children under 13.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>What stays on the device</h2>
+    <p>The game stores progress in a save called <code>voltwarz.save.v1</code>. That includes the high score, coin balance, unlocked paints and suits, settings such as mute, and the ids of coin-pack transactions already granted so a purchase is not applied twice.</p>
+    <p>On iPhone and iPad, the app also copies that same save into on-device Preferences so it can be read again after the web view reloads. It does not leave the device.</p>
+    <p>Uninstalling the app deletes the save.</p>
+  </section>
+
+  <section>
+    <h2>Purchases</h2>
+    <p>Optional coin packs are sold through Apple In-App Purchase. Apple handles the payment. The developer does not run a payment form and does not receive payment details.</p>
+    <p>The game does not send the receipt to the developer or to a receipt-validation company. After Apple tells the app the purchase succeeded, the app adds the coins on the device and then closes the transaction.</p>
+    <p>Restore Purchases asks Apple if this Apple ID has purchases to restore. The coin packs are consumable, so they are not restored. The button is there because Apple expects it, and so a future non-consumable can use it.</p>
+  </section>
+
+  <section>
+    <h2>Optional weather</h2>
+    <p>Real weather is off unless the player turns it on in Settings.</p>
+    <p>If it is on, the device asks for approximate location and sends that latitude and longitude to Open-Meteo (<code>api.open-meteo.com</code>) to choose rain, snow, or clear for the current level. The developer does not receive that location and does not store the forecast. If the request fails, the level keeps its own weather.</p>
+    <p>That request is not analytics and it is not used to track anyone.</p>
+  </section>
+
+  <section>
+    <h2>Children</h2>
+    <p>Volt Warz is not directed at children under 13. It should not be listed in the Kids category. A parent can still hand a device to a child. Ask to Buy, if the family uses it, is handled by Apple. The game does not knowingly collect personal information from children.</p>
+  </section>
+
+  <section>
+    <h2>Changes</h2>
+    <p>If this policy changes, the effective date at the top will change and the new page will replace this one at the same public URL.</p>
+  </section>
+
+  <section>
+    <h2>Contact</h2>
+    <p>Questions about this policy: <a href="mailto:hernandez.2014camaro@icloud.com">hernandez.2014camaro@icloud.com</a></p>
+  </section>
+</main>
+</body>
+</html>
